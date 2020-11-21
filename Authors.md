@@ -5,4 +5,3 @@
 > https://linkedin.com/in/gabriel-santi-binda-b02b3a173
 
 ---
-Engenharia de Computação - 2020<p>
